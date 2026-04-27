@@ -1,1 +1,6 @@
 .agents/
+venv/
+backend/.env
+backend/dashboard.db
+frontend/node_modules/
+__pycache__/
