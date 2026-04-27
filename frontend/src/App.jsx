@@ -4,7 +4,7 @@ import factory from 'react-plotly.js/factory';
 const Plot = (factory.default || factory)(Plotly);
 import axios from 'axios';
 
-const API_URL = 'http://localhost:8000';
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000';
 
 function GaugePanel({ title, value, max = 100, color = "#3b82f6" }) {
   return (
